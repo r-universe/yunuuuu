@@ -8,10 +8,6 @@
 [submodule "ggalign"]
 	path = ggalign
 	url = https://github.com/Yunuuuu/ggalign
-[submodule "padjust"]
-	path = padjust
-	url = https://github.com/Yunuuuu/padjust
-	subdir = r
 [submodule "rsahmi"]
 	path = rsahmi
 	url = https://github.com/Yunuuuu/rsahmi
